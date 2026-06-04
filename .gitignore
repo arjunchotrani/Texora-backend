@@ -1,0 +1,47 @@
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Environment variables (secrets — never commit)
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Debug mask outputs
+debug_*.png
+
+# Test output images
+*.jpg
+*.jpeg
+*.png
+!static/**/*.png
+!static/**/*.jpg
+
+# Rembg model cache
+u2net.onnx
+isnet-general-use.onnx
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Build
+dist/
+build/
+*.egg-info/

@@ -1,0 +1,194 @@
+{
+  "saree": {
+    "silk": {
+      "allowed_poses": ["standing_front", "standing_side", "hands_joined", "dupatta_spread"],
+      "allowed_backgrounds": ["studio_white", "palace_interior", "luxury_interior", "marble_floor", "festive_red"],
+      "blocked_poses": ["walking", "hands_on_hip", "dupatta_flying", "sitting_chair"]
+    },
+    "chiffon": {
+      "allowed_poses": ["standing_front", "standing_side", "dupatta_flying", "dupatta_spread"],
+      "allowed_backgrounds": ["garden_soft", "outdoor_natural", "studio_white", "minimal_grey"],
+      "blocked_poses": ["sitting_chair", "hands_on_hip"]
+    },
+    "georgette": {
+      "allowed_poses": ["standing_front", "dupatta_flying", "dupatta_spread", "hands_joined"],
+      "allowed_backgrounds": ["studio_white", "garden_soft", "palace_interior", "minimal_grey"],
+      "blocked_poses": ["sitting_chair"]
+    },
+    "cotton": {
+      "allowed_poses": ["standing_front", "standing_side", "hands_joined"],
+      "allowed_backgrounds": ["studio_white", "outdoor_natural", "minimal_grey"],
+      "blocked_poses": ["dupatta_flying", "sitting_chair"]
+    },
+    "velvet": {
+      "allowed_poses": ["standing_front", "hands_joined", "dupatta_spread"],
+      "allowed_backgrounds": ["palace_interior", "luxury_interior", "festive_red", "marble_floor"],
+      "blocked_poses": ["dupatta_flying", "sitting_chair", "walking"]
+    },
+    "polyester": {
+      "allowed_poses": ["standing_front", "standing_side", "hands_joined"],
+      "allowed_backgrounds": ["studio_white", "minimal_grey", "outdoor_natural"],
+      "blocked_poses": ["sitting_chair", "dupatta_flying"]
+    }
+  },
+  "anarkali": {
+    "silk": {
+      "allowed_poses": ["standing_front", "standing_side", "hands_joined", "hands_on_hip", "dupatta_spread"],
+      "allowed_backgrounds": ["studio_white", "palace_interior", "luxury_interior", "festive_red", "marble_floor"],
+      "blocked_poses": ["dupatta_flying", "sitting_chair"]
+    },
+    "chiffon": {
+      "allowed_poses": ["standing_front", "walking", "dupatta_flying", "hands_joined"],
+      "allowed_backgrounds": ["garden_soft", "outdoor_natural", "studio_white"],
+      "blocked_poses": ["sitting_chair"]
+    },
+    "georgette": {
+      "allowed_poses": ["standing_front", "standing_side", "walking", "dupatta_flying", "hands_joined"],
+      "allowed_backgrounds": ["studio_white", "garden_soft", "palace_interior", "minimal_grey"],
+      "blocked_poses": ["sitting_chair"]
+    },
+    "cotton": {
+      "allowed_poses": ["standing_front", "standing_side", "walking", "hands_on_hip"],
+      "allowed_backgrounds": ["studio_white", "outdoor_natural", "minimal_grey"],
+      "blocked_poses": ["dupatta_flying", "sitting_chair"]
+    },
+    "velvet": {
+      "allowed_poses": ["standing_front", "hands_joined", "dupatta_spread"],
+      "allowed_backgrounds": ["palace_interior", "luxury_interior", "festive_red", "marble_floor"],
+      "blocked_poses": ["dupatta_flying", "walking", "sitting_chair"]
+    },
+    "polyester": {
+      "allowed_poses": ["standing_front", "standing_side", "walking", "hands_on_hip"],
+      "allowed_backgrounds": ["studio_white", "minimal_grey", "outdoor_natural"],
+      "blocked_poses": ["sitting_chair"]
+    }
+  },
+  "kurti": {
+    "silk": {
+      "allowed_poses": ["standing_front", "standing_side", "hands_on_hip", "hands_joined", "sitting_chair"],
+      "allowed_backgrounds": ["studio_white", "luxury_interior", "palace_interior", "minimal_grey"],
+      "blocked_poses": ["dupatta_flying", "dupatta_spread"]
+    },
+    "chiffon": {
+      "allowed_poses": ["standing_front", "walking", "hands_on_hip", "sitting_chair"],
+      "allowed_backgrounds": ["garden_soft", "outdoor_natural", "studio_white", "minimal_grey"],
+      "blocked_poses": ["dupatta_flying", "dupatta_spread"]
+    },
+    "georgette": {
+      "allowed_poses": ["standing_front", "standing_side", "walking", "hands_on_hip", "sitting_chair"],
+      "allowed_backgrounds": ["studio_white", "minimal_grey", "garden_soft"],
+      "blocked_poses": ["dupatta_flying", "dupatta_spread"]
+    },
+    "cotton": {
+      "allowed_poses": ["standing_front", "standing_side", "walking", "hands_on_hip", "sitting_chair"],
+      "allowed_backgrounds": ["studio_white", "outdoor_natural", "minimal_grey"],
+      "blocked_poses": ["dupatta_flying", "dupatta_spread"]
+    },
+    "velvet": {
+      "allowed_poses": ["standing_front", "hands_joined", "sitting_chair"],
+      "allowed_backgrounds": ["luxury_interior", "palace_interior", "marble_floor"],
+      "blocked_poses": ["dupatta_flying", "dupatta_spread", "walking"]
+    },
+    "polyester": {
+      "allowed_poses": ["standing_front", "standing_side", "walking", "hands_on_hip", "sitting_chair"],
+      "allowed_backgrounds": ["studio_white", "minimal_grey", "outdoor_natural"],
+      "blocked_poses": ["dupatta_flying", "dupatta_spread"]
+    }
+  },
+  "lehenga": {
+    "silk": {
+      "allowed_poses": ["standing_front", "hands_joined", "dupatta_spread"],
+      "allowed_backgrounds": ["palace_interior", "luxury_interior", "festive_red", "marble_floor"],
+      "blocked_poses": ["walking", "hands_on_hip", "dupatta_flying", "sitting_chair"]
+    },
+    "chiffon": {
+      "allowed_poses": ["standing_front", "dupatta_spread", "dupatta_flying"],
+      "allowed_backgrounds": ["garden_soft", "studio_white", "outdoor_natural"],
+      "blocked_poses": ["walking", "sitting_chair", "hands_on_hip"]
+    },
+    "georgette": {
+      "allowed_poses": ["standing_front", "hands_joined", "dupatta_spread", "dupatta_flying"],
+      "allowed_backgrounds": ["studio_white", "palace_interior", "garden_soft"],
+      "blocked_poses": ["walking", "sitting_chair"]
+    },
+    "velvet": {
+      "allowed_poses": ["standing_front", "hands_joined", "dupatta_spread"],
+      "allowed_backgrounds": ["palace_interior", "luxury_interior", "festive_red", "marble_floor"],
+      "blocked_poses": ["walking", "dupatta_flying", "sitting_chair", "hands_on_hip"]
+    },
+    "cotton": {
+      "allowed_poses": ["standing_front", "hands_joined"],
+      "allowed_backgrounds": ["studio_white", "outdoor_natural", "minimal_grey"],
+      "blocked_poses": ["walking", "sitting_chair", "dupatta_flying"]
+    },
+    "polyester": {
+      "allowed_poses": ["standing_front", "hands_joined", "dupatta_spread"],
+      "allowed_backgrounds": ["studio_white", "minimal_grey"],
+      "blocked_poses": ["walking", "sitting_chair", "dupatta_flying"]
+    }
+  },
+  "salwar": {
+    "silk": {
+      "allowed_poses": ["standing_front", "standing_side", "hands_joined", "hands_on_hip", "dupatta_spread"],
+      "allowed_backgrounds": ["studio_white", "palace_interior", "luxury_interior", "minimal_grey"],
+      "blocked_poses": ["dupatta_flying"]
+    },
+    "chiffon": {
+      "allowed_poses": ["standing_front", "walking", "dupatta_flying", "hands_on_hip"],
+      "allowed_backgrounds": ["garden_soft", "outdoor_natural", "studio_white"],
+      "blocked_poses": []
+    },
+    "georgette": {
+      "allowed_poses": ["standing_front", "standing_side", "walking", "hands_on_hip", "dupatta_spread"],
+      "allowed_backgrounds": ["studio_white", "garden_soft", "minimal_grey"],
+      "blocked_poses": []
+    },
+    "cotton": {
+      "allowed_poses": ["standing_front", "standing_side", "walking", "hands_on_hip", "sitting_chair"],
+      "allowed_backgrounds": ["studio_white", "outdoor_natural", "minimal_grey"],
+      "blocked_poses": []
+    },
+    "velvet": {
+      "allowed_poses": ["standing_front", "hands_joined", "dupatta_spread"],
+      "allowed_backgrounds": ["palace_interior", "luxury_interior", "marble_floor"],
+      "blocked_poses": ["dupatta_flying", "walking"]
+    },
+    "polyester": {
+      "allowed_poses": ["standing_front", "standing_side", "walking", "hands_on_hip", "sitting_chair"],
+      "allowed_backgrounds": ["studio_white", "minimal_grey", "outdoor_natural"],
+      "blocked_poses": []
+    }
+  },
+  "bridal": {
+    "silk": {
+      "allowed_poses": ["standing_front", "hands_joined", "dupatta_spread"],
+      "allowed_backgrounds": ["palace_interior", "luxury_interior", "festive_red", "marble_floor"],
+      "blocked_poses": ["walking", "hands_on_hip", "dupatta_flying", "sitting_chair"]
+    },
+    "chiffon": {
+      "allowed_poses": ["standing_front", "dupatta_spread", "dupatta_flying", "hands_joined"],
+      "allowed_backgrounds": ["palace_interior", "garden_soft", "luxury_interior"],
+      "blocked_poses": ["walking", "sitting_chair"]
+    },
+    "georgette": {
+      "allowed_poses": ["standing_front", "hands_joined", "dupatta_spread"],
+      "allowed_backgrounds": ["palace_interior", "luxury_interior", "marble_floor"],
+      "blocked_poses": ["walking", "sitting_chair"]
+    },
+    "velvet": {
+      "allowed_poses": ["standing_front", "hands_joined"],
+      "allowed_backgrounds": ["palace_interior", "luxury_interior", "festive_red"],
+      "blocked_poses": ["walking", "dupatta_flying", "sitting_chair", "hands_on_hip"]
+    },
+    "cotton": {
+      "allowed_poses": ["standing_front", "hands_joined"],
+      "allowed_backgrounds": ["studio_white", "garden_soft"],
+      "blocked_poses": ["dupatta_flying", "sitting_chair"]
+    },
+    "polyester": {
+      "allowed_poses": ["standing_front", "hands_joined", "dupatta_spread"],
+      "allowed_backgrounds": ["studio_white", "minimal_grey"],
+      "blocked_poses": ["dupatta_flying", "sitting_chair"]
+    }
+  }
+}
