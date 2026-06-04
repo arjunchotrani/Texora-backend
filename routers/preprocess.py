@@ -5,6 +5,7 @@ from fastapi.responses import JSONResponse
 from services.compatibility import compatibility_engine
 from services.background_removal import background_removal_service
 from services.quality_check import quality_check_service
+from services.gemini_vision import gemini_vision_service
 from utils.logger import logger
 
 router = APIRouter(prefix="/preprocess", tags=["preprocess"])
@@ -164,6 +165,49 @@ async def get_models(tier: str = "commerce", model_type: str = ""):
     except Exception as e:
         logger.error(f"Get models failed: {e}")
         raise HTTPException(status_code=500, detail="Failed to fetch models")
+
+
+@router.post("/analyze")
+async def analyze_garment(image: UploadFile = File(...)):
+    """Gemini Vision auto-detection — returns detected garment details for seller confirmation.
+
+    Frontend shows this to the seller before generation starts.
+    Falls back to mock data when GEMINI_API_KEY is not set.
+    """
+    try:
+        if not image.content_type or not image.content_type.startswith("image/"):
+            raise HTTPException(status_code=400, detail="Uploaded file must be an image")
+
+        image_bytes = await image.read()
+        if len(image_bytes) == 0:
+            raise HTTPException(status_code=400, detail="Empty image file")
+
+        logger.info(f"Gemini analysis request: {image.filename}, size={len(image_bytes)}")
+
+        analysis = gemini_vision_service.analyze_garment(image_bytes)
+
+        return JSONResponse({
+            "garment_type": analysis.garment_type,
+            "primary_color": analysis.primary_color,
+            "secondary_colors": analysis.secondary_colors,
+            "fabric_estimate": analysis.fabric_estimate,
+            "has_embroidery": analysis.has_embroidery,
+            "embroidery_type": analysis.embroidery_type,
+            "embroidery_coverage": analysis.embroidery_coverage,
+            "has_print": analysis.has_print,
+            "print_type": analysis.print_type,
+            "neckline": analysis.neckline,
+            "sleeve_type": analysis.sleeve_type,
+            "occasion": analysis.occasion,
+            "confidence": analysis.confidence,
+            "source": analysis.source,
+        })
+
+    except HTTPException:
+        raise
+    except Exception as e:
+        logger.error(f"Garment analysis failed: {e}")
+        raise HTTPException(status_code=500, detail="Garment analysis failed")
 
 
 @router.get("/assets/all")

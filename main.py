@@ -5,7 +5,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from contextlib import asynccontextmanager
 from utils.logger import logger
 from services.compatibility import compatibility_engine
-from routers import health, generate, preprocess, export, refinery
+from routers import health, generate, preprocess, export, refinery, fashion_design
 
 
 @asynccontextmanager
@@ -46,3 +46,4 @@ app.include_router(generate.router)
 app.include_router(preprocess.router)
 app.include_router(export.router)
 app.include_router(refinery.router)
+app.include_router(fashion_design.router)

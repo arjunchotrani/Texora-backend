@@ -39,6 +39,7 @@ class TryOnService:
         restore_clothes: bool = True,
         quality: str = "quality",
         model_version: str = "v1.6",
+        seed: int | None = None,
     ) -> bytes:
         """Run virtual try-on and return generated image bytes.
 
@@ -61,7 +62,7 @@ class TryOnService:
         async with httpx.AsyncClient(timeout=30) as client:
             run_id = await self._submit_job(
                 client, garment_url, model_url, category,
-                garment_photo_type, restore_clothes, quality, model_version
+                garment_photo_type, restore_clothes, quality, model_version, seed
             )
             image_url = await self._poll_result(client, run_id)
             return await self._download_result(client, image_url)
@@ -76,6 +77,7 @@ class TryOnService:
         restore_clothes: bool = True,
         quality: str = "quality",
         model_version: str = "v1.6",
+        seed: int | None = None,
     ) -> str:
         """Submit generation job and return run ID."""
         payload = {
@@ -88,6 +90,8 @@ class TryOnService:
             "model_version": model_version,
             "num_samples": 1,
         }
+        if seed is not None:
+            payload["seed"] = seed
         logger.info(f"Submitting FASHN job for category={category}")
         response = await client.post(
             f"{_FASHN_BASE}/run",

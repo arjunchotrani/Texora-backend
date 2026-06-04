@@ -11,6 +11,9 @@ class GarmentCategory(str, Enum):
     lehenga = "lehenga"
     salwar = "salwar"
     bridal = "bridal"
+    sherwani = "sherwani"
+    kurta_pajama = "kurta_pajama"
+    pathani = "pathani"
 
 
 class FabricType(str, Enum):
